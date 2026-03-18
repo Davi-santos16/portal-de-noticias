@@ -1,7 +1,7 @@
 .grid {
   display: grid;
 }
-.grid-template-column {
+.grid-flow-column {
   grid-auto-flow: column;
 }
 
@@ -11,6 +11,10 @@
 
 .gap-16 {
   gap: 16px;
+}
+
+.gap-32 {
+  gap: 32px;
 }
 
 .text-2xl {
